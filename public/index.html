@@ -16,14 +16,17 @@
 
 </head>
 
-
 <body>
 
-<div class="background"></div>
-<div class="noise"></div>
+    <video class="bg-video" autoplay muted loop playsinline preload="auto">
+        <source src="./bg.mp4" type="video/mp4">
+    </video>
 
+    <div class="background-overlay"></div>
 
-<header class="navbar">
+    <div class="noise"></div>
+
+    <header class="navbar">
 
     <a href="#home" class="logo">
         RAPLI<span>ART</span>
@@ -42,6 +45,19 @@
 
         <a href="#works">
             WORKS
+        </a>
+
+        <a href="#book-store">
+            BOOKS STORE
+        </a>
+        
+        
+        <a href="community.html" class="protected-link">
+            COMMUNITY
+        </a>
+
+        <a href="settings.html" class="protected-link">
+            SETTINGS
         </a>
 
     </nav>
@@ -64,9 +80,6 @@
 <main>
 
 
-    <!-- =========================
-         HOME
-    ========================== -->
 
     <section
         id="home"
@@ -111,8 +124,7 @@
                 <p class="hero-description">
 
                     Turning imagination
-                    <br>
-                    into visual experiences.
+                
 
                 </p>
 
@@ -404,6 +416,35 @@
     </section>
 
 
+    
+    <!-- BOOK STORE -->
+    <section id="book-store" class="book-store section">
+
+        <div class="book-store-header">
+            <div>
+                <p class="eyebrow">DISCOVER & READ</p>
+                <h2>
+                    BOOK <span>STORE.</span>
+                </h2>
+                <p class="book-store-description">
+                   Temukan books anda setelah anda login!
+                </p>
+            </div>
+
+            <a href="#book-store" class="book-refresh" id="refreshBooks">
+                REFRESH ↻
+            </a>
+        </div>
+
+        <div class="book-status" id="bookStatus">
+            Mengambil data buku...
+        </div>
+
+        <div class="book-grid" id="bookGrid"></div>
+
+    </section>
+
+
 
     <!-- =========================
          FINAL
@@ -502,8 +543,11 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
 
 
-<!-- JAVASCRIPT -->
+<!-- SUPABASE AUTH (dibutuhkan agar tombol logout memutus sesi Google) -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
 
+<!-- JAVASCRIPT -->
 <script src="landing.js"></script>
 
 

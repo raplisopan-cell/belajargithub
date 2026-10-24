@@ -1,174 +1,141 @@
 <!DOCTYPE html>
-
 <html lang="id">
-
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a10">
+  <meta name="description" content="Masuk atau buat akun RAPLIART.">
+  <title>Masuk — RAPLIART</title>
 
-
-<meta charset="UTF-8">
-
-<meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
->
-
-<title>HALAMAN LOGIN</title>
-
-<link rel="stylesheet" href="style.css">
-
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
 </head>
-
 <body>
+  <div class="auth-glow glow-a"></div>
+  <div class="auth-glow glow-b"></div>
 
-<div class="background">
+  <div class="intro-overlay" id="introOverlay" aria-hidden="true">
+    <div class="intro-noise"></div>
+    <div class="intro-content">
+      <div class="intro-symbol">R<span>®</span></div>
+      <p class="intro-kicker">RAPLIART PRESENTS</p>
+      <h1 class="intro-wordmark">BANGZHEL<span>.</span></h1>
+      <div class="intro-rule"><i></i></div>
+      <p class="intro-caption">A CREATIVE WORLD IN MOTION</p>
+    </div>
+    <div class="intro-counter">
+      <span id="introCounter">00</span><span> / EXPERIENCE</span>
+    </div>
+  </div>
 
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
+  <header class="auth-topbar">
+    <a class="brand" href="/" aria-label="RAPLIART Home">
+      <span class="brand-mark">R</span> RAPLI<span>ART</span>
+    </a>
+    <a class="top-link" href="/">KEMBALI KE WEBSITE <span>↗</span></a>
+  </header>
 
-</div>
+  <main class="auth-shell">
+    <section class="auth-story">
+      <p class="eyebrow"><span class="status-dot"></span> YOUR CREATIVE WORLD</p>
+      <h1>BUAT DUNIAMU.<br><span>JADI BAGIANNYA.</span></h1>
+      <p class="story-copy">Satu ruang untuk karya, ide, dan orang-orang yang punya visi yang sama.</p>
 
-
-<div class="grid"></div>
-
-
-<main class="app">
-
-    <section class="login-container">
-
-        <div class="login-box">
-
-
-            <div class="app-logo">
-                <span>⚡</span>
-            </div>
-
-
-            <div class="title-wrapper">
-
-                <h1>
-                    HALAMAN LOGIN
-                </h1>
-
-                <div class="title-line"></div>
-
-            </div>
-
-
-            <p class="subtitle">
-
-                Selamat datang kembali 👋
-                <br>
-                Silakan login untuk melanjutkan
-
-            </p>
-
-
-            <form id="loginForm">
-
-
-                <div class="input-group">
-
-                    <label for="email">
-                        EMAIL
-                    </label>
-
-                    <div class="input-wrapper">
-
-                        <span class="input-icon">
-                            ✉
-                        </span>
-
-                        <input
-                            type="email"
-                            id="email"
-                            placeholder="Masukkan email"
-                            autocomplete="email"
-                            required
-                        >
-
-                    </div>
-
-                </div>
-
-
-                <div class="input-group">
-
-                    <label for="password">
-                        PASSWORD
-                    </label>
-
-                    <div class="input-wrapper">
-
-                        <span class="input-icon">
-                            🔒
-                        </span>
-
-                        <input
-                            type="password"
-                            id="password"
-                            placeholder="Masukkan password"
-                            autocomplete="current-password"
-                            required
-                        >
-
-                        <button
-                            type="button"
-                            class="show-password"
-                            id="showPassword"
-                        >
-                            👁
-                        </button>
-
-                    </div>
-
-                </div>
-
-
-                <button
-                    type="submit"
-                    class="login-button"
-                >
-
-                    <span>LOGIN</span>
-                    <span class="arrow">→</span>
-
-                </button>
-
-
-            </form>
-
-
-            <p id="message"></p>
-
-
-            <div id="userData"></div>
-
-
-            <div class="security-text">
-                🔐 Login diamankan dengan JWT
-            </div>
-
-
-            <a
-                href="index.html"
-                class="back-button"
-            >
-                ← KEMBALI KE RAPLIART
-            </a>
-
-
+      <div class="manifesto">
+        <span class="manifesto-index">R / 001</span>
+        <div>
+          <strong>CREATE WITHOUT LIMITS.</strong>
+          <small>RAPLIART MEMBER ACCESS</small>
         </div>
+        <span class="manifesto-arrow">↗</span>
+      </div>
 
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
     </section>
 
-</main>
+    <section class="auth-card" aria-labelledby="authTitle">
+      <div class="card-head">
+        <div class="mini-mark">R</div>
+        <div>
+          <p class="eyebrow">RAPLIART® / MEMBER ACCESS</p>
+          <h2 id="authTitle">Selamat datang.</h2>
+          <p class="subhead" id="authSubtitle">Masuk untuk melanjutkan ke ruang kreatif lo.</p>
+        </div>
+      </div>
 
+      <div class="auth-tabs" role="tablist" aria-label="Pilih mode autentikasi">
+        <button class="auth-tab active" id="loginTab" type="button" role="tab" aria-selected="true">MASUK</button>
+        <button class="auth-tab" id="registerTab" type="button" role="tab" aria-selected="false">BUAT AKUN</button>
+      </div>
 
-<script src="script.js"></script>
+      <button id="googleButton" class="google-button" type="button" hidden>
+        <span class="google-g" aria-hidden="true">G</span>
+        <span>Lanjutkan dengan Google</span>
+        <span class="button-arrow">↗</span>
+      </button>
 
+      <div class="separator"><span>ATAU DENGAN EMAIL</span></div>
 
+      <form id="authForm" novalidate>
+        <div class="field" id="nameField" hidden>
+          <label for="name">NAMA TAMPILAN</label>
+          <input id="name" name="name" autocomplete="name" maxlength="60" placeholder="Nama yang ingin ditampilkan">
+        </div>
+
+        <div class="field">
+          <label for="email">ALAMAT EMAIL</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="nama@email.com">
+        </div>
+
+        <div class="field" id="passwordField">
+          <div class="label-row">
+            <label for="password">KATA SANDI</label>
+            <button id="forgotButton" class="text-button" type="button">Lupa password?</button>
+          </div>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password" minlength="5" required placeholder="Minimal 5 karakter">
+            <button id="togglePassword" class="eye-button" type="button" aria-label="Tampilkan kata sandi">LIHAT</button>
+          </div>
+        </div>
+
+        <div class="field" id="confirmField" hidden>
+          <label for="confirmPassword">ULANGI KATA SANDI</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" minlength="5" placeholder="Ketik ulang kata sandi">
+        </div>
+
+        <div class="field" id="resetConfirmField" hidden>
+          <label for="resetPassword">KATA SANDI BARU</label>
+          <input id="resetPassword" name="resetPassword" type="password" autocomplete="new-password" minlength="5" placeholder="Minimal 5 karakter">
+        </div>
+
+        <p id="authMessage" class="auth-message" role="status" aria-live="polite"></p>
+
+        <button id="submitButton" class="submit-button" type="submit">
+          <span>MASUK KE RAPLIART</span><span>↗</span>
+        </button>
+      </form>
+
+      <p class="legal-note">Dengan melanjutkan, lo menyetujui aturan komunitas dan menggunakan akun secara bertanggung jawab.</p>
+
+      <p class="switch-copy" id="switchCopy">
+        Belum punya akun?
+        <button id="switchMode" class="text-button" type="button">Buat akun</button>
+      </p>
+    </section>
+  </main>
+
+  <footer class="auth-footer">
+    <span>© RAPLIART</span>
+    <span>DESIGNED FOR CREATORS <b>•</b> EST. 2026</span>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="supabase-config.js"></script>
+  <script defer src="login.js"></script>
 </body>
-
 </html>
