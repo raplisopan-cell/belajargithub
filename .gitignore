@@ -1,9 +1,17 @@
+
+# Dependencies
 node_modules/
+
+# Environment dan rahasia
 .env
+.env.*
+!.env.example
+
+# Prisma
 .prisma/
 
+# Konfigurasi lokal
 .agents/
 .claude/
 .cursor/
 .devin/
-generated/
